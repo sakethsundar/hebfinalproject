@@ -1,0 +1,209 @@
+landmark,block,template_index,region,dist_mm
+1,fixed,554,temporal,7.027614578004775
+2,fixed,187,temporal,8.59425035158665
+3,fixed,54,dorsomedial frontal,3.1445627877290363
+4,fixed,267,dorsomedial frontal,4.0985873538782736
+5,fixed,638,lateral frontal,6.093071046722137
+6,fixed,640,lateral frontal,3.043881017733885
+7,fixed,868,temporal,11.864180441204871
+8,fixed,122,occipital,2.320510890252796
+9,fixed,107,occipital,6.038598934832792
+10,fixed,891,superior parietal,2.59059840655727
+11,fixed,145,temporal,12.630335792188268
+12,fixed,469,temporal,18.61356311925745
+13,fixed,535,temporal,10.525812727330603
+14,fixed,379,temporal,15.959991909053077
+15,fixed,190,temporal,5.402498437036293
+16,fixed,189,superior parietal,4.438848655129343
+17,fixed,266,lateral frontal,4.908491398928294
+18,fixed,893,lateral frontal,9.273035054984499
+19,frontal,239,lateral frontal,2.977694932541495
+20,frontal,434,lateral frontal,1.2277165553166378
+21,frontal,425,lateral frontal,3.3884337645873597
+22,frontal,804,dorsomedial frontal,1.5653291313591928
+23,frontal,974,inferior parietal,1.2007283604949741
+24,frontal,532,lateral frontal,10.438067389508994
+25,frontal,763,lateral frontal,4.446433715727286
+26,frontal,563,lateral frontal,4.78271197077957
+27,frontal,971,lateral frontal,3.0351636136366524
+28,frontal,297,lateral frontal,2.6605322196558
+29,frontal,980,lateral frontal,3.1823952145425376
+30,frontal,133,lateral frontal,4.430720457347447
+31,frontal,553,lateral frontal,4.313793292156817
+32,frontal,893,lateral frontal,9.14165795722178
+33,frontal,843,lateral frontal,1.0075671058488653
+34,frontal,852,lateral frontal,3.098912675238277
+35,frontal,982,lateral frontal,2.6126935002600913
+36,frontal,971,lateral frontal,3.818557959006366
+37,frontal,876,dorsomedial frontal,1.8892000107235745
+38,frontal,267,dorsomedial frontal,3.3131416872791433
+39,frontal,964,lateral frontal,3.672061933855908
+40,frontal,779,superior parietal,1.8872720112495183
+41,frontal,997,dorsomedial frontal,4.79068030673131
+42,frontal,992,lateral frontal,1.732566855522216
+43,frontal,377,lateral frontal,5.444647426258154
+44,frontal,759,lateral frontal,3.9735041308044594
+45,frontal,593,lateral frontal,3.2613488007947846
+46,frontal,649,lateral frontal,3.1653863554187334
+47,frontal,878,dorsomedial frontal,0.8987256412175381
+48,frontal,24,superior parietal,4.317956474035213
+49,frontal,644,lateral frontal,2.199029961449929
+50,frontal,215,lateral frontal,4.7715610367673325
+51,frontal,154,lateral frontal,5.2486621630826615
+52,frontal,414,dorsomedial frontal,2.9652542879629444
+53,frontal,177,lateral frontal,4.526788019662312
+54,frontal,26,lateral frontal,6.802853964091532
+55,frontal,364,lateral frontal,3.675763186779138
+56,frontal,526,lateral frontal,5.400238614556679
+57,frontal,673,lateral frontal,3.678580021416862
+58,frontal,748,lateral frontal,2.1079545141919076
+59,frontal,52,lateral frontal,5.06270833729682
+60,frontal,544,dorsomedial frontal,3.5145463576995133
+61,frontal,383,lateral frontal,2.608327338539217
+62,frontal,266,lateral frontal,4.279060419087852
+63,frontal,67,lateral frontal,3.2979377470124125
+64,frontal,447,lateral frontal,3.212738249096893
+65,frontal,157,lateral frontal,2.0661224816386072
+66,frontal,183,lateral frontal,5.6450731734869875
+67,frontal,726,dorsomedial frontal,3.9689250959282885
+68,frontal,54,dorsomedial frontal,3.5316560022031505
+69,frontal,508,lateral frontal,3.363314990365337
+70,frontal,839,lateral frontal,2.039815727998305
+71,frontal,301,dorsomedial frontal,3.5954413030731955
+72,frontal,962,lateral frontal,4.541245193618383
+73,frontal,657,lateral frontal,4.774157729300715
+74,frontal,949,lateral frontal,3.0784501184570576
+75,frontal,281,lateral frontal,1.8619238637933455
+76,frontal,926,lateral frontal,2.59732695764042
+77,frontal,72,dorsomedial frontal,2.874798657231212
+78,frontal,854,superior parietal,3.423721941663293
+79,neocortex,784,occipital,4.961241719339108
+80,neocortex,283,inferior parietal,3.741613456717002
+81,neocortex,458,superior parietal,3.3059183242169876
+82,neocortex,829,inferior parietal,3.481834719094363
+83,neocortex,290,superior parietal,2.9701554727604336
+84,neocortex,896,inferior parietal,4.712477842981762
+85,neocortex,830,occipital,6.262697213312655
+86,neocortex,959,inferior parietal,1.7653652006507066
+87,neocortex,557,lateral frontal,8.228432908454032
+88,neocortex,893,lateral frontal,5.961920108186274
+89,neocortex,73,temporal,4.5437169172282985
+90,neocortex,217,inferior parietal,4.4071933053084145
+91,neocortex,143,superior parietal,2.1491274836219585
+92,neocortex,97,inferior parietal,2.6642050326302815
+93,neocortex,165,lateral frontal,5.505428034992199
+94,neocortex,462,superior parietal,2.195400974398021
+95,neocortex,570,superior parietal,4.982256425233124
+96,neocortex,750,occipital,6.619332693798118
+97,neocortex,941,inferior parietal,1.924037775372231
+98,neocortex,158,inferior parietal,4.2336218791539615
+99,neocortex,221,temporal,3.8952516204911087
+100,neocortex,397,lateral frontal,4.7813401291760105
+101,neocortex,602,temporal,4.00037910378735
+102,neocortex,952,inferior parietal,4.992376628153997
+103,neocortex,932,occipital,4.581789681668279
+104,neocortex,426,inferior parietal,4.142327744859667
+105,neocortex,715,lateral frontal,4.612630258155324
+106,neocortex,750,occipital,5.420053776776829
+107,neocortex,163,superior parietal,2.7821761998942858
+108,neocortex,791,superior parietal,5.014251837490487
+109,neocortex,689,lateral frontal,5.263508161724295
+110,neocortex,894,lateral frontal,5.167127529963587
+111,neocortex,91,temporal,6.219833726069478
+112,neocortex,56,inferior parietal,1.1927936231404463
+113,neocortex,810,occipital,4.86449513906998
+114,neocortex,890,superior parietal,3.3728977983408246
+115,neocortex,232,inferior parietal,2.6575925419387127
+116,neocortex,630,temporal,3.3947079718694604
+117,neocortex,576,inferior parietal,4.528748556485574
+118,neocortex,439,temporal,5.40669789649711
+119,neocortex,696,inferior parietal,3.004377786820438
+120,neocortex,66,occipital,4.580333520562792
+121,neocortex,36,superior parietal,1.166179585474942
+122,neocortex,53,lateral frontal,5.442206621742542
+123,neocortex,428,superior parietal,3.709192399362097
+124,neocortex,340,superior parietal,4.941377855704146
+125,neocortex,640,lateral frontal,5.481187859690612
+126,neocortex,575,inferior parietal,1.4827770676815102
+127,neocortex,33,temporal,4.553715339291522
+128,neocortex,611,lateral frontal,3.498186033316851
+129,neocortex,60,superior parietal,1.3084464471740662
+130,neocortex,701,inferior parietal,5.59630695797455
+131,neocortex,634,superior parietal,2.819198425430584
+132,neocortex,858,inferior parietal,2.774016785567193
+133,neocortex,891,superior parietal,4.281685296403274
+134,neocortex,43,inferior parietal,5.208964383491706
+135,neocortex,222,superior parietal,4.211217418040784
+136,neocortex,979,inferior parietal,3.9955076841216086
+137,neocortex,348,lateral frontal,1.3556970422509584
+138,neocortex,612,lateral frontal,3.629757685446724
+139,neocortex,769,temporal,1.5010456481972745
+140,neocortex,487,inferior parietal,4.203201129112432
+141,neocortex,309,superior parietal,5.152109198534959
+142,neocortex,661,inferior parietal,4.053656164371095
+143,neocortex,526,lateral frontal,4.8247216272613915
+144,neocortex,42,superior parietal,1.098745773160894
+145,neocortex,86,inferior parietal,3.264778094468911
+146,neocortex,939,occipital,2.991081739397785
+147,neocortex,921,inferior parietal,4.78125844630412
+148,neocortex,51,inferior parietal,5.691742486101233
+149,neocortex,629,temporal,4.309349148090212
+150,neocortex,404,lateral frontal,3.4787861793865456
+151,neocortex,41,temporal,4.755842388493873
+152,neocortex,774,inferior parietal,3.7795823841566714
+153,neocortex,155,temporal,3.766182612391768
+154,neocortex,716,inferior parietal,5.180072786651595
+155,neocortex,521,lateral frontal,4.428145871434771
+156,neocortex,122,occipital,1.361611312293473
+157,neocortex,987,superior parietal,4.405281167994254
+158,neocortex,928,superior parietal,5.3248579290223095
+159,neocortex,906,lateral frontal,4.317884578039053
+160,neocortex,872,lateral frontal,6.544241319192905
+161,neocortex,672,temporal,2.2147997721301156
+162,neocortex,514,inferior parietal,2.8772188958064433
+163,neocortex,253,occipital,4.419564673843483
+164,neocortex,609,inferior parietal,3.907913497809806
+165,neocortex,219,inferior parietal,3.7898297068421343
+166,neocortex,773,inferior parietal,6.351895407531401
+167,neocortex,116,inferior parietal,3.884494579690486
+168,neocortex,325,inferior parietal,2.498807314758517
+169,neocortex,55,inferior parietal,1.6922177142885435
+170,neocortex,719,superior parietal,3.32933735579803
+171,neocortex,119,superior parietal,3.4802885497545586
+172,neocortex,865,lateral frontal,4.703147995609103
+173,neocortex,561,superior parietal,2.907954794806593
+174,neocortex,551,superior parietal,3.241911678559045
+175,neocortex,864,lateral frontal,3.3265637854204315
+176,neocortex,837,inferior parietal,3.9685326460033763
+177,neocortex,821,temporal,5.509183428277971
+178,neocortex,567,lateral frontal,3.5401406412538217
+179,cerebellum,664,infratentorial,5.1700595368728415
+180,cerebellum,966,infratentorial,3.7228833733623876
+181,cerebellum,148,infratentorial,1.1016232580324405
+182,cerebellum,17,infratentorial,4.489409728092806
+183,cerebellum,264,infratentorial,4.260206497764926
+184,cerebellum,614,infratentorial,6.168167665019725
+185,cerebellum,884,infratentorial,3.893480002578641
+186,cerebellum,807,infratentorial,6.280654017096391
+187,cerebellum,662,infratentorial,1.64428941043305
+188,cerebellum,614,infratentorial,4.248155349581513
+189,cerebellum,376,infratentorial,1.6010077743538027
+190,cerebellum,662,infratentorial,7.850048191972435
+191,cerebellum,152,infratentorial,4.319511229622163
+192,cerebellum,389,infratentorial,3.6322916347834293
+193,cerebellum,199,infratentorial,4.668248905008955
+194,cerebellum,832,infratentorial,2.975308184038314
+195,cerebellum,23,infratentorial,6.226904769461785
+196,cerebellum,452,infratentorial,5.0775004046873935
+197,cerebellum,737,infratentorial,8.15139066651676
+198,cerebellum,95,infratentorial,3.5479705049638635
+199,cerebellum,374,infratentorial,5.2470099000895285
+200,cerebellum,956,infratentorial,4.792279665299693
+201,cerebellum,65,infratentorial,10.000469572383619
+202,cerebellum,269,infratentorial,7.421171255477867
+203,cerebellum,96,infratentorial,4.315863166777323
+204,cerebellum,327,infratentorial,3.0657656731076433
+205,cerebellum,269,infratentorial,10.275600571639265
+206,cerebellum,461,infratentorial,3.9929449320875214
+207,cerebellum,257,infratentorial,3.548571989090488
+208,cerebellum,998,infratentorial,2.8100783210865683
